@@ -518,6 +518,17 @@
         "tel": "0688387803",
         "email": "walterfix@hotmail.com"
       }
+    ],
+    "2026-12-28": [
+      {
+        "h": "10:30",
+        "client": "Thierry PICQ",
+        "soin": "Massage Relaxant Corps",
+        "duree": "1h 30",
+        "prix": "128 €",
+        "tel": "0608093114",
+        "email": "tpicq@orange.fr"
+      }
     ]
   },
   "conges": []
