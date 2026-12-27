@@ -529,6 +529,17 @@
         "tel": "0608093114",
         "email": "tpicq@orange.fr"
       }
+    ],
+    "2027-01-04": [
+      {
+        "h": "13:00",
+        "client": "Maxime Picq",
+        "soin": "Massage Relaxant Corps",
+        "duree": "1 heure",
+        "prix": "90&nbsp;€",
+        "tel": "0666770154",
+        "email": "maximepicq@orange.fr"
+      }
     ]
   },
   "conges": []
